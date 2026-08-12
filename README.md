@@ -13,7 +13,7 @@
 | 奇门遁甲 | `taibu-core` (hhszzzz/taibu) | 408⭐ | 九宫/八门/九星/八神/值符值使/拆补置闰 |
 | 六爻 | `taibu-core` | 408⭐ | 京房八宫/纳甲/六亲/六神/世应/动变/用神 |
 
-> 三者均经已知八字（1990-06-15 10:30 男）实测验证：四柱 `庚午 壬午 辛巳 癸巳`、紫微示例命盘均正确。
+> 三者均经多个已知八字实测验证，四盘输出与引擎独立运行结果一致。
 
 ## 快速开始
 
@@ -21,7 +21,7 @@
 npm install   # 安装引擎依赖
 
 # 1) 四盘齐排（出生时间 → 测命格）
-node scripts/sihe.mjs "1990-06-15 10:30" male "示例城市"
+node scripts/sihe.mjs "1990-06-15 10:30" male "Beijing"
 
 # 2) 只排单盘
 node scripts/sihe.mjs --bazi "1990-06-15 10:30" male
@@ -31,7 +31,7 @@ node scripts/sihe.mjs --ziwei "1990-06-15 10:30" male
 node scripts/sihe.mjs --qimen "2026-08-06 09:30"
 node scripts/sihe.mjs --liuyao "2026-08-06 09:30" "今年事业运"
 
-# 4) 真太阳时（提供经度，如示例城市约 116.4°E）
+# 4) 真太阳时（提供经度，如北京约 116.4°E）
 node scripts/sihe.mjs "1990-06-15 10:30" male --longitude 116.4
 
 # 5) JSON 输出（程序化消费）
